@@ -1,0 +1,34 @@
+*{
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* margin: 5px 2px; */
+}
+
+ul{
+    display: flex;
+}
+
+li{
+    margin: 0 2rem;
+}
+a{
+    color: black;
+}
+h2{
+    color: brown;
+    margin: 2rem 30rem;
+}
+
+button{
+    padding: 4px;
+    border: none;
+    background-color: red;
+    color: white;
+    
+}
